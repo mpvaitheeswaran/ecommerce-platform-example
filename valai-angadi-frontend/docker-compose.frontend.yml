@@ -1,0 +1,6 @@
+services:
+  shell:           { build: { context: ., dockerfile: apps/shell/Dockerfile },          ports: ["4200:80"] }
+  mfe-storefront:  { build: { context: ., dockerfile: apps/mfe-storefront/Dockerfile }, ports: ["4201:80"] }
+  mfe-account:     { build: { context: ., dockerfile: apps/mfe-account/Dockerfile },    ports: ["4202:80"] }
+  mfe-seller:      { build: { context: ., dockerfile: apps/mfe-seller/Dockerfile },     ports: ["4203:80"] }
+  mfe-admin:       { build: { context: ., dockerfile: apps/mfe-admin/Dockerfile },      ports: ["4204:80"] }

@@ -1,0 +1,14 @@
+{
+  "name": "valai-angadi-frontend",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n shell,store,acct,seller,admin \"npm:start -w apps/shell\" \"npm:dev -w apps/mfe-storefront\" \"npm:dev -w apps/mfe-account\" \"npm:start -w apps/mfe-seller\" \"npm:start -w apps/mfe-admin\""
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}

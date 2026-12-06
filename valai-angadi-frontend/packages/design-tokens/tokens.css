@@ -1,0 +1,11 @@
+:root {
+  --v-green-900: #1b5e20;
+  --v-green-700: #2e7d32;
+  --v-green-500: #43a047;
+  --v-green-50: #e8f5e9;
+  --v-radius: 16px;
+  --v-font: "Open Sans", Arial, sans-serif;
+}
+body {
+  font-family: var(--v-font);
+}

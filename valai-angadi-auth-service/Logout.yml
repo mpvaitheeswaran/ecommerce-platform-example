@@ -1,0 +1,18 @@
+info:
+  name: Logout
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: http://localhost:8080/api/v1/auth/logout
+  headers:
+    - name: Authorization
+      value: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJiMDMxNGMyOC1kMDFhLTQzNzEtYWRiNi00ODNjNGQ1OTQ1ODUiLCJlbWFpbCI6InZhaXRoaUBnbWFpbC5jb20iLCJyb2xlIjoiQ1VTVE9NRVIiLCJ0eXBlIjoiQUNDRVNTIiwiaWF0IjoxNzcyNzI5NzY5LCJleHAiOjE3NzI3MzA2Njl9._deyVrmLrgDPYTIYhHIp10ujTRbSCYzHRvAHM0v37MA
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
